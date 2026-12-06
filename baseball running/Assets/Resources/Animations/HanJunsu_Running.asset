@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43223118f4ee64645baf52582c178e7c, type: 3}
+  m_Name: HanJunsu_Running
+  m_EditorClassIdentifier: 
+  hitboxes:
+  - sprite: {fileID: 21300000, guid: 519449406c98f94469fa11c62453c4dd, type: 3}
+    offset: {x: 0.065, y: 0.95}
+    size: {x: 1.05, y: 1.9}
+  - sprite: {fileID: 21300000, guid: fee57d9a9ceabb64fbe4b1a4de93353d, type: 3}
+    offset: {x: 0, y: 0.95}
+    size: {x: 1.1, y: 1.9}
+  - sprite: {fileID: 21300000, guid: 03032d67dc100d748af3f3c687230d78, type: 3}
+    offset: {x: -0.035, y: 0.95}
+    size: {x: 1.11, y: 1.9}
+  - sprite: {fileID: 21300000, guid: ccd21d9f71ac2a34483bca077a69831b, type: 3}
+    offset: {x: -0.075, y: 0.96}
+    size: {x: 1.17, y: 1.9}
+  - sprite: {fileID: 21300000, guid: 4ffee4309a356bc4984c47c73f92d72b, type: 3}
+    offset: {x: -0.095, y: 0.955}
+    size: {x: 1.17, y: 1.91}
+  - sprite: {fileID: 21300000, guid: f18d99ba2991f294f927228c06854284, type: 3}
+    offset: {x: -0.08, y: 0.955}
+    size: {x: 1.1, y: 1.91}
+  - sprite: {fileID: 21300000, guid: ee9d37ebf553fc047bc37114421f0454, type: 3}
+    offset: {x: -0.045, y: 0.955}
+    size: {x: 0.99, y: 1.91}
+  - sprite: {fileID: 21300000, guid: 91dba2afb7051304abe131a0d72beb7d, type: 3}
+    offset: {x: 0.015, y: 0.96}
+    size: {x: 0.89, y: 1.88}
+  - sprite: {fileID: 21300000, guid: bc4647ec5d1d95749af93fa0a13f67bc, type: 3}
+    offset: {x: 0.11, y: 0.955}
+    size: {x: 0.86, y: 1.87}
+  - sprite: {fileID: 21300000, guid: 2c24d78d3c995b743a3c6e1c0e8592c1, type: 3}
+    offset: {x: 0.065, y: 0.945}
+    size: {x: 1.05, y: 1.89}
+  - sprite: {fileID: 21300000, guid: 7d76651a849305e468d0c755ef19ce1a, type: 3}
+    offset: {x: 0.005, y: 0.945}
+    size: {x: 1.15, y: 1.89}
+  - sprite: {fileID: 21300000, guid: fbf9d7dc9a27e824bb09c2d8c58976bb, type: 3}
+    offset: {x: -0.045, y: 0.945}
+    size: {x: 1.17, y: 1.89}
+  - sprite: {fileID: 21300000, guid: a505d698c3c453546b8bb7be21ee9f7f, type: 3}
+    offset: {x: -0.08, y: 0.95}
+    size: {x: 1.22, y: 1.9}
+  - sprite: {fileID: 21300000, guid: abeace5c9745b08418b9afb0ac8ea9e8, type: 3}
+    offset: {x: -0.105, y: 0.95}
+    size: {x: 1.23, y: 1.9}
+  - sprite: {fileID: 21300000, guid: 0a00acd600b8b004fa36b42a76648b9e, type: 3}
+    offset: {x: -0.07, y: 0.955}
+    size: {x: 1.24, y: 1.91}
+  - sprite: {fileID: 21300000, guid: 560d026f4c5d3ad4e95f874ba49510b0, type: 3}
+    offset: {x: -0.07, y: 0.955}
+    size: {x: 1.1, y: 1.91}
+  - sprite: {fileID: 21300000, guid: 0ad9fe00a3bed1c448d5fb4396b38f45, type: 3}
+    offset: {x: -0.015, y: 0.955}
+    size: {x: 1.01, y: 1.91}
+  - sprite: {fileID: 21300000, guid: 4c716d617cebae742a70828b642b617b, type: 3}
+    offset: {x: 0.03, y: 0.95}
+    size: {x: 0.94, y: 1.9}
+  - sprite: {fileID: 21300000, guid: bdb435b8e9dc54d4986fe09a332d9218, type: 3}
+    offset: {x: 0.095, y: 0.95}
+    size: {x: 0.91, y: 1.9}
+  - sprite: {fileID: 21300000, guid: 89f6bdae73df132439212dc38467c29e, type: 3}
+    offset: {x: 0.065, y: 0.95}
+    size: {x: 1.05, y: 1.9}
