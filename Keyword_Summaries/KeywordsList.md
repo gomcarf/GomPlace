@@ -69,6 +69,7 @@
     - [IDisposable](keywords/IDisposable.md)
     - [IDisposable](keywords/IDisposable2.md)
         - [using](keywords/Using.md)
+- [NET GC 세대 (Generation 0/1/2): 세대별 수집 원리](keywords/NETGCGeneration.md)
 - [Stackalloc](keywords/Stackalloc.md)
 - [Zero Allocation](keywords/ZeroAllocation.md)
 - [Using과 Dispose](keywords/UsingDispose.md)
@@ -221,4 +222,5 @@
 - [확장메서드(Extension Method)](keywords/ExtensionMethod.md)
 - [this vs base](keywords/thisVSbase.md)
 - [NameSpace](keywords/NameSpace.md)
+- [NameSpace using지시](keywords/NameSpaceUsing.md)
 
