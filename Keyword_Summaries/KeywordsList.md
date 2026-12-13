@@ -70,6 +70,7 @@
     - [IDisposable](keywords/IDisposable2.md)
         - [using](keywords/Using.md)
 - [NET GC 세대 (Generation 0/1/2): 세대별 수집 원리](keywords/NETGCGeneration.md)
+- [NET GC : 대형 객체 힙(LOH)](keywords/NETGCLOH.md)
 - [Stackalloc](keywords/Stackalloc.md)
 - [Zero Allocation](keywords/ZeroAllocation.md)
 - [Using과 Dispose](keywords/UsingDispose.md)
@@ -223,4 +224,4 @@
 - [this vs base](keywords/thisVSbase.md)
 - [NameSpace](keywords/NameSpace.md)
 - [NameSpace using지시](keywords/NameSpaceUsing.md)
-
+- [Sealed](keywords/sealed.md)
