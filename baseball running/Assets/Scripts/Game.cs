@@ -116,7 +116,7 @@ public class Game : MonoBehaviour
 
         Destroy(player, 1.0f);
 
-        panel_GameOver.SetActive(true);
+        //panel_GameOver.SetActive(true);
     }
 
     public void RestartGame()
